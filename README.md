@@ -1,1 +1,1 @@
-# aeuropaexploration.github.io/index.html
+# aeuropaexploration.github.io
